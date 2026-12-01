@@ -5,7 +5,7 @@ Learning different coding langauges and advanced techniques through small projec
 
 
 
-### C/C++
+## C/C++
 <details>
 <summary><strong>Building a Lisp (C)</strong></summary>
 <ul>
@@ -26,8 +26,7 @@ Learning different coding langauges and advanced techniques through small projec
 <li>Reinforced understanding of maths behind the rendering pipeline</li></ul>
 </details>
 
-
-### Python
+## Python
 <details>
 <summary><strong>Pokemon</strong></summary>
 <ul>
@@ -45,16 +44,38 @@ Learning different coding langauges and advanced techniques through small projec
 <details>
 <summary><strong>Random Notion Projects</strong></summary>
 <ul>
-<li>Mainly formatting for Notion</li></ul>
+<li>Mainly formatting for Notion (using Pandas)</li></ul>
 </details>
 
+## HTML/CSS
+## JavaScript
+## R
+<details>
+<summary><strong>Chatomics FigRemake</strong></summary>
+<ul>
+<li>Worked through ChIP-Seq analysis pipeline</li>
+<li>Introduction to R and `GenomicRanges` library</li>
+<li>Use of Conda Environments</li></ul>
+</details>
 
-### HTML/CSS
+<details>
+<summary><strong>Cold Zebrafish</strong></summary>
+<ul>
+<li></li></ul>
+</details>
 
-### JavaScript
+## SQL
+<details>
+<summary><strong>Bookstore (MySQL)</strong></summary>
+<ul>
+<li>Learning MySQL from tutorial project</li></ul>
+</details>
 
-### R
-
-
-
+<details>
+<summary><strong>Spotify</strong></summary>
+<ul>
+<li>Importing data from `.csv` file to SQL using Python</li>
+<li>Working with many-to-many tables</li>
+</ul>
+</details>
 
