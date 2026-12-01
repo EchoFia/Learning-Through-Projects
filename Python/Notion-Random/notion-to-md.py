@@ -20,6 +20,20 @@ def surround_bold(m):
     """ Used for replacing **...** to <strong>...</strong> """
     return f'<strong>{m.group()}</strong>'.replace('**', '')
 
+def h3_to_h1(md):
+    """ Converts all H3 headers to H1 headers """
+    for i in range(len(md)):
+        md[i] = md[i].replace('###', '#')
+
+    return md
+
+def h3_to_h2(md):
+    """ Converts all H3 headers to H1 headers """
+    for i in range(len(md)):
+        md[i] = md[i].replace('###', '##')
+
+    return md
+
 ### =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-= ###
 
 ### Converting to HTML ###
@@ -129,6 +143,8 @@ def main():
 
     toggle_list = toggle_to_toggle_html(toggle_list)
     toggle_list = ul_to_toggle_html(toggle_list)
+
+    toggle_list = h3_to_h2(toggle_list)
 
     # Add back the removed '\n'
     ### NOT SURE ABOUT IGNORING BLANK STRINGS

@@ -18,10 +18,25 @@
     - Internet scraping the Wiki
     - Following the rules set out by the Wiki
 - **Random Notion Projects**
-    - Mainly formatting for Notion
+    - Mainly formatting for Notion (using Pandas)
 
 ### HTML/CSS
 
 ### JavaScript
 
 ### R
+
+- **Chatomics FigRemake**
+    - Worked through ChIP-Seq analysis pipeline
+    - Introduction to R and `GenomicRanges` library
+    - Use of Conda Environments
+- **Cold Zebrafish**
+    - 
+
+### SQL
+
+- **Bookstore (MySQL)**
+    - Learning MySQL from tutorial project
+- **Spotify**
+    - Importing data from `.csv` file to SQL using Python
+    - Working with many-to-many tables
